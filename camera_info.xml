@@ -1,0 +1,174 @@
+<dv version="2.0">
+    <node name="mainloop" path="/mainloop/">
+        <attr key="_guiSupport" type="string">{"lastDeployedHash":"bae69e6e4b3a6b7779159ee5bb9685a4391bd569"}</attr>
+        <node name="_visualizer_accumulator___frames_0" path="/mainloop/_visualizer_accumulator___frames_0/">
+            <attr key="_guiSupport" type="string">{"visualizerX":12,"visualizerY":0,"size":4,"minimized":false,"boxX":400.0,"boxY":500.0}</attr>
+            <attr key="_priorityAttributes" type="string">compression,ipAddress,portNumber</attr>
+            <attr key="compression" type="string">NONE</attr>
+            <attr key="ipAddress" type="string">127.0.0.1</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="maxConcurrentConnections" type="int">10</attr>
+            <attr key="maxConnectionsBacklog" type="int">5</attr>
+            <attr key="maxDataBacklog" type="int">5</attr>
+            <attr key="moduleLibrary" type="string">dv_output_net_tcp_server</attr>
+            <attr key="portNumber" type="int">44661</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="timeout" type="long">0</attr>
+            <node name="inputs" path="/mainloop/_visualizer_accumulator___frames_0/inputs/">
+                <node name="output0" path="/mainloop/_visualizer_accumulator___frames_0/inputs/output0/">
+                    <attr key="from" type="string">accumulator[frames]</attr>
+                </node>
+            </node>
+        </node>
+        <node name="_visualizer_capture___frames_0" path="/mainloop/_visualizer_capture___frames_0/">
+            <attr key="_guiSupport" type="string">{"visualizerX":12,"visualizerY":4,"size":4,"minimized":false,"boxX":400.0,"boxY":500.0}</attr>
+            <attr key="_priorityAttributes" type="string">compression,ipAddress,portNumber</attr>
+            <attr key="compression" type="string">NONE</attr>
+            <attr key="ipAddress" type="string">127.0.0.1</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="maxConcurrentConnections" type="int">10</attr>
+            <attr key="maxConnectionsBacklog" type="int">5</attr>
+            <attr key="maxDataBacklog" type="int">5</attr>
+            <attr key="moduleLibrary" type="string">dv_output_net_tcp_server</attr>
+            <attr key="portNumber" type="int">0</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="timeout" type="long">0</attr>
+            <node name="inputs" path="/mainloop/_visualizer_capture___frames_0/inputs/">
+                <node name="output0" path="/mainloop/_visualizer_capture___frames_0/inputs/output0/">
+                    <attr key="from" type="string">capture[frames]</attr>
+                </node>
+            </node>
+        </node>
+        <node name="_visualizer_capture___imu_0" path="/mainloop/_visualizer_capture___imu_0/">
+            <attr key="_guiSupport" type="string">{"visualizerX":12,"visualizerY":8,"size":4,"minimized":false,"boxX":400.0,"boxY":500.0}</attr>
+            <attr key="_priorityAttributes" type="string">compression,ipAddress,portNumber</attr>
+            <attr key="compression" type="string">NONE</attr>
+            <attr key="ipAddress" type="string">127.0.0.1</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="maxConcurrentConnections" type="int">10</attr>
+            <attr key="maxConnectionsBacklog" type="int">5</attr>
+            <attr key="maxDataBacklog" type="int">5</attr>
+            <attr key="moduleLibrary" type="string">dv_output_net_tcp_server</attr>
+            <attr key="portNumber" type="int">33025</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="timeout" type="long">0</attr>
+            <node name="inputs" path="/mainloop/_visualizer_capture___imu_0/inputs/">
+                <node name="output0" path="/mainloop/_visualizer_capture___imu_0/inputs/output0/">
+                    <attr key="from" type="string">capture[imu]</attr>
+                </node>
+            </node>
+        </node>
+        <node name="_visualizer_noiseFilter___events_0" path="/mainloop/_visualizer_noiseFilter___events_0/">
+            <attr key="_guiSupport" type="string">{"visualizerX":0,"visualizerY":0,"size":12,"minimized":false,"boxX":400.0,"boxY":500.0}</attr>
+            <attr key="_priorityAttributes" type="string">compression,ipAddress,portNumber</attr>
+            <attr key="compression" type="string">NONE</attr>
+            <attr key="ipAddress" type="string">127.0.0.1</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="maxConcurrentConnections" type="int">10</attr>
+            <attr key="maxConnectionsBacklog" type="int">5</attr>
+            <attr key="maxDataBacklog" type="int">5</attr>
+            <attr key="moduleLibrary" type="string">dv_output_net_tcp_server</attr>
+            <attr key="portNumber" type="int">41027</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="timeout" type="long">0</attr>
+            <node name="inputs" path="/mainloop/_visualizer_noiseFilter___events_0/inputs/">
+                <node name="output0" path="/mainloop/_visualizer_noiseFilter___events_0/inputs/output0/">
+                    <attr key="from" type="string">noiseFilter[events]</attr>
+                </node>
+            </node>
+        </node>
+        <node name="accumulator" path="/mainloop/accumulator/">
+            <attr key="_guiSupport" type="string">{"boxX":100.0,"boxY":300.0}</attr>
+            <attr key="_priorityAttributes" type="string">accumulationTime</attr>
+            <attr key="accumulationNumber" type="int">100000</attr>
+            <attr key="accumulationTime" type="int">33</attr>
+            <attr key="colorDemosaicing" type="bool">false</attr>
+            <attr key="decayFunction" type="string">Exponential</attr>
+            <attr key="decayParam" type="double">1000000.0</attr>
+            <attr key="eventContribution" type="float">0.15</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="maxPotential" type="float">1.0</attr>
+            <attr key="minPotential" type="float">0.0</attr>
+            <attr key="moduleLibrary" type="string">dv_accumulator</attr>
+            <attr key="neutralPotential" type="float">0.0</attr>
+            <attr key="rectifyPolarity" type="bool">false</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="sliceMethod" type="string">TIME</attr>
+            <attr key="synchronousDecay" type="bool">false</attr>
+            <node name="inputs" path="/mainloop/accumulator/inputs/">
+                <node name="events" path="/mainloop/accumulator/inputs/events/">
+                    <attr key="from" type="string">capture[events]</attr>
+                </node>
+            </node>
+        </node>
+        <node name="capture" path="/mainloop/capture/">
+            <attr key="_guiSupport" type="string">{"boxX":350.0,"boxY":100.0}</attr>
+            <attr key="_priorityAttributes" type="string">running</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="moduleLibrary" type="string">dv_dvxplorer_m</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="saveToFlash" type="bool">false</attr>
+            <attr key="serialNumber" type="string">DXUS0088</attr>
+            <node name="events" path="/mainloop/capture/events/">
+                <attr key="_priorityAttributes" type="string"/>
+                <attr key="contrastThresholdOff" type="int">9</attr>
+                <attr key="contrastThresholdOn" type="int">9</attr>
+                <attr key="cropHeight" type="int">480</attr>
+                <attr key="cropStartX" type="int">0</attr>
+                <attr key="cropStartY" type="int">0</attr>
+                <attr key="cropWidth" type="int">640</attr>
+                <attr key="flatten" type="string">none</attr>
+                <attr key="flipHorizontal" type="bool">false</attr>
+                <attr key="flipVertical" type="bool">false</attr>
+                <attr key="globalHold" type="bool">true</attr>
+                <attr key="globalReset" type="bool">false</attr>
+                <attr key="readoutFPS" type="string">5000 (variable)</attr>
+                <attr key="subsampleHorizontal" type="string">none</attr>
+                <attr key="subsampleVertical" type="string">none</attr>
+            </node>
+            <node name="imu" path="/mainloop/capture/imu/">
+                <attr key="_priorityAttributes" type="string">runAccelerometer,runGyroscope</attr>
+                <attr key="accelDataRate" type="string">800 Hz</attr>
+                <attr key="accelFilter" type="string">Normal</attr>
+                <attr key="accelRange" type="string">±4G</attr>
+                <attr key="gyroDataRate" type="string">800 Hz</attr>
+                <attr key="gyroFilter" type="string">Normal</attr>
+                <attr key="gyroRange" type="string">±500°/s</attr>
+                <attr key="runAccelerometer" type="bool">true</attr>
+                <attr key="runGyroscope" type="bool">true</attr>
+                <attr key="runTemperature" type="bool">true</attr>
+            </node>
+            <node name="system" path="/mainloop/capture/system/">
+                <attr key="_priorityAttributes" type="string"/>
+                <attr key="timeInterval" type="int">10000</attr>
+                <attr key="usbTransfersNumber" type="int">32</attr>
+                <attr key="usbTransfersSize" type="int">8192</attr>
+            </node>
+        </node>
+        <node name="noiseFilter" path="/mainloop/noiseFilter/">
+            <attr key="_guiSupport" type="string">{"boxX":550.0,"boxY":300.0}</attr>
+            <attr key="_priorityAttributes" type="string">backgroundActivityEnable</attr>
+            <attr key="backgroundActivityCheckPolarity" type="bool">false</attr>
+            <attr key="backgroundActivityEnable" type="bool">true</attr>
+            <attr key="backgroundActivitySupportMax" type="int">8</attr>
+            <attr key="backgroundActivitySupportMin" type="int">1</attr>
+            <attr key="backgroundActivityTime" type="int">2000</attr>
+            <attr key="backgroundActivityTwoLevels" type="bool">false</attr>
+            <attr key="hotPixelCount" type="int">10000</attr>
+            <attr key="hotPixelEnable" type="bool">false</attr>
+            <attr key="hotPixelLearn" type="bool">false</attr>
+            <attr key="hotPixelList" type="string"/>
+            <attr key="hotPixelTime" type="int">1000000</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="moduleLibrary" type="string">dv_dvsnoisefilter</attr>
+            <attr key="refractoryPeriodEnable" type="bool">true</attr>
+            <attr key="refractoryPeriodTime" type="int">100</attr>
+            <attr key="running" type="bool">true</attr>
+            <node name="inputs" path="/mainloop/noiseFilter/inputs/">
+                <node name="events" path="/mainloop/noiseFilter/inputs/events/">
+                    <attr key="from" type="string">capture[events]</attr>
+                </node>
+            </node>
+        </node>
+    </node>
+</dv>
