@@ -1,33 +1,7 @@
-import matplotlib.pyplot as plt
-import numpy as np
-import os
-from mpl_toolkits.mplot3d import Axes3D
-plt.rcParams['figure.figsize'] = [16, 8]
-plt.rcParams.update({'font.size': 18})
 
 
-obs = np.loadtxt(os.path.join('frame_data_events.csv'),delimiter=',',usecols=(2,3), max_rows=10000)
 
-U, S, VT = np.linalg.svd(obs,full_matrices=0)
 
-fig1 = plt.figure()
-ax1 = fig1.add_subplot(121)
-ax1.semilogy(S,'-o',color='k')
-ax2 = fig1.add_subplot(122)
-ax2.plot(np.cumsum(S)/np.sum(S),'-o',color='k')
 
-plt.show()
 
-fig2 = plt.figure()
-ax = fig2.add_subplot(111, projection='3d')
 
-for j in range(obs.shape[0]):
-    x = VT[0,:] @ obs[j,:].T
-    y = VT[1,:] @ obs[j,:].T
-    # z = VT[2,:] @ obs[j,:].T
-    
-
-    ax.scatter(x,y,marker='o',color='b',s=50)
-
-ax.view_init(25,20)
-plt.show()
